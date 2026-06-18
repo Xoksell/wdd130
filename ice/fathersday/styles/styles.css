@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background-color: #f5f0e6;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #333;
+}
+
+#wrapper {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.25rem 0;
+}
+
+header nav li {
+    display: inline-block;
+    margin-right: 1rem;
+    font-size: 0.95rem;
+}
+
+main h1 {
+    font-size: 1.75rem;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+section h2 {
+    font-size: 1.2rem;
+    margin: 1rem 0 0.35rem 0;
+}
+
+section p {
+    font-size: 1rem;
+    line-height: 1.45;
+    margin: 0 0 0.75rem 0;
+}
+
+footer {
+    font-size: 0.85rem;
+    margin-top: 1.5rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #ccc;
+    color: #555;
+}

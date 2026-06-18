@@ -1,0 +1,16 @@
+Name of projet - Portal Page Porfolio
+
+wireframe - https://wireframe.cc/kNOkmh
+
+logo will be in anothr fiel on zip.
+
+Collors: 
+Dominant main color - #F8F9FA
+Font collor - #212529
+Primary color for header and buttons - #007BFF
+Second color - #0056B3
+For some background blocks color - #E9ECEF
+
+Fonts I wll use:
+Heading - Montserrat, Poppins
+Main font - Roboto, Open Sans

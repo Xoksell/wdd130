@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <h2 class="section-title">Favorite devotionals</h2>
+        <table class="devo-table">
+          <thead>
+            <tr>
+              <th>Speaker</th>
+              <th>Title</th>
+              <th>Location</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Trent Shippen</td>
+              <td>Become Legendary</td>
+              <td>BYU-Idaho Center, Rexburg</td>
+              <td>2026</td>
+            </tr>
+            <tr>
+              <td>Selena Robins</td>
+              <td>Spiritual Discernment</td>
+              <td>BYU-Idaho, Rexburg</td>
+              <td>2026</td>
+            </tr>
+            <tr>
+              <td>Kassandra M. Mackley</td>
+              <td>The Transforming Power of Jesus Christ</td>
+              <td>BYU-Idaho, Rexburg</td>
+              <td>2026</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2 class="section-title">Add a devotional</h2>
+        <form class="devo-form" action="#" method="get">
+          <label for="speaker">Speaker</label>
+          <input type="text" id="speaker" name="speaker" placeholder="Name" />
+
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" placeholder="Talk title" />
+
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location" placeholder="Campus or city" />
+
+          <label for="year">Year</label>
+          <input type="text" id="year" name="year" placeholder="e.g. 2026" />
+
+          <button type="submit">Add to list</button>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

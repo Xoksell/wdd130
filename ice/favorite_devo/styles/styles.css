@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #d3d3d3, #001f3f);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.container {
+  text-align: center;
+}
+
+.header {
+  padding: 20px 0;
+}
+
+.header-image {
+  background-image: url('../images/icenter.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+
+}
+
+.header-image h1 {
+  margin: 0;
+  line-height: 0.9;
+    font-size: 3.5em;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  background: #00000055;
+}
+
+.content-box {
+  background-color: white;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 900px;
+  padding: 40px;
+  box-shadow: 5px 5px 0px black;
+  min-height: 400px;
+}
+
+.section-title {
+  color: #001f3f;
+  font-size: 1.25rem;
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+.devo-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.devo-table th,
+.devo-table td {
+  border: 1px solid #001f3f;
+  padding: 10px 12px;
+}
+
+.devo-table thead {
+  background: #001f3f;
+  color: #fff;
+}
+
+.devo-table tbody tr:nth-child(even) {
+  background: #e8eef4;
+}
+
+.devo-form {
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.devo-form label {
+  color: #001f3f;
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.devo-form label:first-of-type {
+  margin-top: 0;
+}
+
+.devo-form input {
+  padding: 8px 10px;
+  border: 1px solid #888;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.devo-form button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: #001f3f;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.devo-form button:hover {
+  background: #003366;
+}
+
